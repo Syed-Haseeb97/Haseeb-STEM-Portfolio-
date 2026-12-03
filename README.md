@@ -36,12 +36,12 @@ Windows desktop AI assistant with a floating UI, voice input/output, Gemini-powe
 
 ## 📦 Other Projects
 
-### MOBILITY
-Campus vehicle rental marketplace prototype. Browse by campus zone, list vehicles, manage bookings, and run owner/admin workflows.
+### IIITT Student Portal
+Official native Android portal for IIIT Tiruchirappalli with OTP institutional authentication, live IST timetable & faculty directory, bundled PDF preview, deadline tracking, and branch-targeted FCM push notifications.
 
-- **Repo:** [github.com/Syed-Haseeb97/mobility_03](https://github.com/Syed-Haseeb97/mobility_03)
-- **Live:** [mobility-03.vercel.app](https://mobility-03.vercel.app)
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Three.js
+- **Repo:** [github.com/Syed-Haseeb97/iiitt-portal-app](https://github.com/Syed-Haseeb97/iiitt-portal-app)
+- **Live / APK:** [iiitt-portal-app.vercel.app](https://iiitt-portal-app.vercel.app)
+- **Stack:** React, TypeScript, Capacitor, Android, Neon Postgres, Firebase FCM
 
 ### DeReel
 Android app built in a 24-hour Startup Sprint. Instagram WebView with Home feed and general Reels redirected to the DM inbox; Reels opened from a DM are guarded against navigation into the general feed.
