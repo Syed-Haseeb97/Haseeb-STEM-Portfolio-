@@ -12,7 +12,7 @@ https://syed-haseeb97.github.io/Haseeb-STEM-Portfolio-/
 
 ## 👋 About
 
-I'm Haseeb, a B.Tech CSE student at IIIT Tiruchirappalli and founding engineer at [dormy.in](https://dormy.in).
+I'm Haseeb, a B.Tech CSE student at IIIT Tiruchirappalli
 
 I focus on agentic AI, automation workflows, and practical product engineering. I use AI-assisted development together with solid software practices to ship maintainable tools and prototypes.
 
